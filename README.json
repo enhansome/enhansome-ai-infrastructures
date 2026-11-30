@@ -21,7 +21,7 @@
                 "open_issues": 1,
                 "owner": "kubeflow",
                 "repo": "kubeflow",
-                "stars": 15982,
+                "stars": 15984,
                 "topics": [
                   "agentic-ai",
                   "ai",
@@ -65,7 +65,7 @@
                 "open_issues": 1485,
                 "owner": "intel",
                 "repo": "ipex-llm",
-                "stars": 8843,
+                "stars": 8844,
                 "topics": [
                   "gpu",
                   "llm",
@@ -147,7 +147,7 @@
                 "open_issues": 415,
                 "owner": "microsoft",
                 "repo": "nni",
-                "stars": 14369,
+                "stars": 14370,
                 "topics": [
                   "automated-machine-learning",
                   "automl",
@@ -230,11 +230,11 @@
                 "id": 136202695,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T03:36:49Z",
-                "open_issues": 2297,
+                "last_commit": "2026-11-30T03:33:45Z",
+                "open_issues": 2295,
                 "owner": "mlflow",
                 "repo": "mlflow",
-                "stars": 29008,
+                "stars": 29022,
                 "topics": [
                   "agentops",
                   "agents",
@@ -277,11 +277,11 @@
                 "id": 71932349,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T23:26:33Z",
-                "open_issues": 3897,
+                "last_commit": "2026-11-30T04:04:05Z",
+                "open_issues": 3920,
                 "owner": "ray-project",
                 "repo": "ray",
-                "stars": 44399,
+                "stars": 44410,
                 "topics": [
                   "data-science",
                   "deep-learning",
@@ -397,11 +397,11 @@
                 "id": 45717250,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T03:26:22Z",
-                "open_issues": 3416,
+                "last_commit": "2026-11-30T04:04:30Z",
+                "open_issues": 3427,
                 "owner": "tensorflow",
                 "repo": "tensorflow",
-                "stars": 201766,
+                "stars": 201853,
                 "topics": [
                   "deep-learning",
                   "deep-neural-networks",
@@ -466,11 +466,11 @@
                 "id": 154739597,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T20:37:00Z",
-                "open_issues": 2688,
+                "last_commit": "2026-11-30T02:21:29Z",
+                "open_issues": 2694,
                 "owner": "jax-ml",
                 "repo": "jax",
-                "stars": 36694,
+                "stars": 36699,
                 "topics": [
                   "jax"
                 ]
@@ -500,7 +500,7 @@
                 "open_issues": 75,
                 "owner": "Tencent",
                 "repo": "PocketFlow",
-                "stars": 2913,
+                "stars": 2914,
                 "topics": [
                   "automl",
                   "computer-vision",
@@ -531,10 +531,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-24T19:47:31Z",
-                "open_issues": 562,
+                "open_issues": 582,
                 "owner": "apache",
                 "repo": "tvm",
-                "stars": 13927,
+                "stars": 13930,
                 "topics": [
                   "compiler",
                   "deep-learning",
@@ -740,11 +740,11 @@
                     "id": 45717250,
                     "language": "C++",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-29T03:26:22Z",
-                    "open_issues": 3416,
+                    "last_commit": "2026-11-30T04:04:30Z",
+                    "open_issues": 3427,
                     "owner": "tensorflow",
                     "repo": "tensorflow",
-                    "stars": 201766,
+                    "stars": 201853,
                     "topics": [
                       "deep-learning",
                       "deep-neural-networks",
@@ -841,7 +841,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:44:03.245Z",
+    "last_updated": "2026-11-30T04:13:27.193Z",
     "original_repository_info": {
       "archived": false,
       "description": "Infrastructures™ for Machine Learning Training/Inference in Production.",
